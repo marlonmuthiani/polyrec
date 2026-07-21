@@ -1,5 +1,6 @@
 # Polymarket BTC Dashboard (polyrec)
 
+First things first: follow txbaba on X: https://x.com/txbabaxyz
 Real-time terminal dashboard for Polymarket BTC 15-minute UP/DOWN prediction markets. Aggregates price feeds from Chainlink oracle, Binance, and Polymarket orderbook data. Includes backtesting tools for trading strategy research.
 
 ## Features
